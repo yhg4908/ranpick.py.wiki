@@ -21,3 +21,13 @@ It provides random numbers by complementing the shortcomings of the random syste
 ![PyPI - Downloads](https://img.shields.io/pypi/dw/ranpick)
 
 ![PyPI - Downloads](https://img.shields.io/pypi/dm/ranpick)
+
+## install
+Install by running the code below in terminal.
+```bash
+pip install ranpick
+```
+And then we import ranpick using the import statement below.
+```python
+from ranpick import (modules)
+```
