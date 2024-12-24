@@ -5,7 +5,7 @@ It provides random numbers by complementing the shortcomings of the random syste
 
 
 ## modules
-- rannumber
+- [rannumber](https://github.com/yhg4908/ranpick.py/wiki/ranpick%E2%80%90-rannumber)
 - ranrandom
 
 **Clicking on a module's name will take you to that module's wiki.**
