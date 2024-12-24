@@ -9,3 +9,15 @@ It provides random numbers by complementing the shortcomings of the random syste
 - ranrandom
 
 **Clicking on a module's name will take you to that module's wiki.**
+
+## version
+![PyPI - Version](https://img.shields.io/pypi/v/ranpick)
+
+![PyPI - Python Version](https://img.shields.io/pypi/pyversions/ranpick)
+
+## downloads
+![PyPI - Downloads](https://img.shields.io/pypi/dd/ranpick)
+
+![PyPI - Downloads](https://img.shields.io/pypi/dw/ranpick)
+
+![PyPI - Downloads](https://img.shields.io/pypi/dm/ranpick)
