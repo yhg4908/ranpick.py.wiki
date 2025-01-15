@@ -22,6 +22,8 @@ It provides random numbers by complementing the shortcomings of the random syste
 
 ![PyPI - Downloads](https://img.shields.io/pypi/dm/ranpick)
 
+[![PyPI Downloads](https://static.pepy.tech/badge/ranpick)](https://pepy.tech/projects/ranpick)
+
 ## install
 Install by running the code below in terminal.
 ```bash
