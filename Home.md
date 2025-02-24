@@ -18,9 +18,9 @@ It provides random numbers by complementing the shortcomings of the random syste
 ## downloads
 ![PyPI - Downloads](https://img.shields.io/pypi/dd/ranpick)
 
-![PyPI - Downloads](https://img.shields.io/pypi/dw/ranpick)
+[![PyPI Downloads](https://static.pepy.tech/badge/ranpick/week)](https://pepy.tech/projects/ranpick)
 
-![PyPI - Downloads](https://img.shields.io/pypi/dm/ranpick)
+[![PyPI Downloads](https://static.pepy.tech/badge/ranpick/month)](https://pepy.tech/projects/ranpick)
 
 [![PyPI Downloads](https://static.pepy.tech/badge/ranpick)](https://pepy.tech/projects/ranpick)
 
